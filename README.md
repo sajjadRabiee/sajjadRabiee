@@ -81,7 +81,7 @@ I'm a backend engineer who builds systems for some of Iran's largest tech compan
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sajjadRabiee&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph"/>
+  <img src="https://ghchart.rshah.org/409ba5/sajjadRabiee" alt="Contribution chart"/>
 </p>
 
 <p align="center">
