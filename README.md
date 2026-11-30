@@ -75,18 +75,3 @@ I'm a backend engineer who builds systems for some of Iran's largest tech compan
   <img src="https://github-readme-stats.vercel.app/api?username=sajjadRabiee&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub stats"/>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sajjadRabiee&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top languages"/>
 </p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=sajjadRabiee&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
-</p>
-
-<p align="center">
-  <img src="https://ghchart.rshah.org/409ba5/sajjadRabiee" alt="Contribution chart"/>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sajjadRabiee/sajjadRabiee/output/github-contribution-grid-snake-dark.svg"/>
-    <img src="https://raw.githubusercontent.com/sajjadRabiee/sajjadRabiee/output/github-contribution-grid-snake.svg" alt="Contribution snake"/>
-  </picture>
-</p>
